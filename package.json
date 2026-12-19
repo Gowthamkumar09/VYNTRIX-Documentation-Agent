@@ -1,0 +1,10 @@
+{
+  "name": "vyntrix-documentation-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Audits Markdown documentation quality, computes README completeness scores, and checks local file links.",
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "test": "node --test test/agent.test.mjs"
+  }
+}
